@@ -46,3 +46,6 @@ exec easyeffects --hide-window &
 
 # kde connect
 exec kdeconnectd &
+
+# polkit agent
+exec lxqt-policykit-agent &
