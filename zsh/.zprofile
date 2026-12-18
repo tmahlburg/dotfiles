@@ -24,7 +24,8 @@ fi
 
 if [ "$(hostname)" = "mal" ] ; then
 	export WLR_NO_HARDWARE_CURSORS=1
-	pipewire &
+	mkdir -p .log
+	pipewire &> ~/.log/pipewire.log &
 fi
 
 # autostart sway
